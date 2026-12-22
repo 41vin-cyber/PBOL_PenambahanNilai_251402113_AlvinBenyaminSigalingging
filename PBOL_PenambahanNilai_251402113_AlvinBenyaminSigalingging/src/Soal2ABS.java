@@ -1,8 +1,8 @@
 // Import Locale agar pemisah desimal keluaran tidak bergantung pengaturan bahasa komputer
 import java.util.Locale;
 
-// Class Soal2 adalah program yang menghitung nilai kuis Andi
-public class Soal2 {
+// Class Soal2ABS adalah program yang menghitung nilai kuis Andi
+public class Soal2ABS {
     // Method main adalah titik awal program dijalankan
     public static void main(String[] args) {
         // Simpan kelima nilai kuis Andi ke dalam sebuah array sesuai soal
@@ -55,5 +55,5 @@ public class Soal2 {
         System.out.printf(Locale.ROOT, "%-15s: %s%n", "Status", status);
     // Penutup method main
     }
-// Penutup class Soal2
+// Penutup class Soal2ABS
 }

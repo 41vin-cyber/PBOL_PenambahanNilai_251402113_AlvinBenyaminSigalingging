@@ -4,12 +4,12 @@ Tugas penambahan nilai Praktikum Pemrograman Berorientasi Objek Lanjutan.
 
 - NIM: 251402113
 - Nama: Alvin Benyamin Sigalingging
+- Inisial: ABS
 
 ## Isi
 
 | File | Soal |
 |------|------|
-| `src/Soal1.java` | Kasir Warung Kopi Bu Sari (variabel, input, aritmatika, if-else) |
-| `src/Soal2.java` | Nilai kuis Andi (array, perulangan for, if-else) |
-| `src/Soal3.java` | Parkir kampus (method, parameter dan return, if-else) |
-
+| `src/Soal1ABS.java` | Kasir Warung Kopi Bu Sari (variabel, input, aritmatika, if-else) |
+| `src/Soal2ABS.java` | Nilai kuis Andi (array, perulangan for, if-else) |
+| `src/Soal3ABS.java` | Parkir kampus (method, parameter dan return, if-else) |

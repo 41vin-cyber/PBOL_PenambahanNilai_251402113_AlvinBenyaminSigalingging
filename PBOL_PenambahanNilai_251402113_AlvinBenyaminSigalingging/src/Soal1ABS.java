@@ -1,8 +1,8 @@
 // Import Scanner agar program bisa membaca masukan dari keyboard
 import java.util.Scanner;
 
-// Class Soal1 adalah program kasir sederhana Warung Kopi Bu Sari
-public class Soal1 {
+// Class Soal1ABS adalah program kasir sederhana Warung Kopi Bu Sari
+public class Soal1ABS {
     // Harga satu gelas kopi sesuai soal adalah Rp5.000
     static final int HARGA_KOPI = 5000;
     // Harga satu gelas teh sesuai soal adalah Rp3.000
@@ -79,5 +79,5 @@ public class Soal1 {
         }
     // Penutup method mintaJumlah
     }
-// Penutup class Soal1
+// Penutup class Soal1ABS
 }

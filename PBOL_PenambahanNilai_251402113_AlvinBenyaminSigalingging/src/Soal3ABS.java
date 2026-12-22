@@ -1,5 +1,5 @@
-// Class Soal3 adalah program penghitung biaya parkir kampus milik Pak Joko
-public class Soal3 {
+// Class Soal3ABS adalah program penghitung biaya parkir kampus milik Pak Joko
+public class Soal3ABS {
     // Tarif jam pertama parkir motor adalah Rp3.000
     static final int TARIF_JAM_PERTAMA = 3000;
     // Tarif setiap jam berikutnya setelah jam pertama adalah Rp2.000
@@ -50,5 +50,5 @@ public class Soal3 {
         return biaya;
     // Penutup method hitungBiaya
     }
-// Penutup class Soal3
+// Penutup class Soal3ABS
 }
