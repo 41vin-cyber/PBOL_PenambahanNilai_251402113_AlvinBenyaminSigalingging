@@ -1,3 +1,6 @@
+// Import Locale agar pemisah desimal keluaran tidak bergantung pengaturan bahasa komputer
+import java.util.Locale;
+
 // Class Soal2 adalah program yang menghitung nilai kuis Andi
 public class Soal2 {
     // Method main adalah titik awal program dijalankan
@@ -43,13 +46,13 @@ public class Soal2 {
         // Penutup blok percabangan penentuan status
         }
         // Tampilkan rata-rata dengan satu angka di belakang titik desimal
-        System.out.printf("%-15s: %.1f%n", "Rata-rata", rataRata);
+        System.out.printf(Locale.ROOT, "%-15s: %.1f%n", "Rata-rata", rataRata);
         // Tampilkan nilai tertinggi dari kelima kuis
-        System.out.printf("%-15s: %d%n", "Nilai tertinggi", tertinggi);
+        System.out.printf(Locale.ROOT, "%-15s: %d%n", "Nilai tertinggi", tertinggi);
         // Tampilkan nilai terendah dari kelima kuis
-        System.out.printf("%-15s: %d%n", "Nilai terendah", terendah);
+        System.out.printf(Locale.ROOT, "%-15s: %d%n", "Nilai terendah", terendah);
         // Tampilkan status kelulusan Andi
-        System.out.printf("%-15s: %s%n", "Status", status);
+        System.out.printf(Locale.ROOT, "%-15s: %s%n", "Status", status);
     // Penutup method main
     }
 // Penutup class Soal2

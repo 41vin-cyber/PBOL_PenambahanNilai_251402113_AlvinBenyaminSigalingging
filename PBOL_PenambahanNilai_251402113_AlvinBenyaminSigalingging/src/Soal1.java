@@ -49,6 +49,14 @@ public class Soal1 {
         while (true) {
             // Cetak label pertanyaan dengan lebar tetap agar titik dua sejajar
             System.out.printf("%-13s: ", label);
+            // Periksa apakah aliran masukan masih menyisakan data sebelum dibaca
+            if (!input.hasNext()) {
+                // Cetak baris baru agar keluaran tidak menempel pada label pertanyaan
+                System.out.println();
+                // Kembalikan nol sebagai nilai bawaan saat masukan sudah habis
+                return 0;
+            // Penutup blok pemeriksaan ketersediaan masukan
+            }
             // Periksa apakah masukan berikutnya berupa bilangan bulat
             if (input.hasNextInt()) {
                 // Ambil bilangan bulat tersebut dari masukan
