@@ -1,9 +1,4 @@
-# Folder dokumen soal tidak ikut di-commit
 docs/
-
-# Folder konfigurasi IDE tidak ikut di-commit
 .idea/
-
-# Hasil kompilasi javac tidak ikut di-commit
 out/
 *.class
