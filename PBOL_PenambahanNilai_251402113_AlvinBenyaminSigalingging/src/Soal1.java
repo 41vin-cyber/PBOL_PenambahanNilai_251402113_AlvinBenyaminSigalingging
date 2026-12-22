@@ -28,6 +28,7 @@ public class Soal1 {
         if (totalHarga >= BATAS_DISKON) {
             // Diskon dihitung dari total harga lalu dibulatkan ke bawah ke rupiah penuh
             diskon = (int) (totalHarga * PERSEN_DISKON);
+        // Penutup blok percabangan pemberian diskon
         }
         // Total bayar adalah total harga setelah dikurangi diskon
         int totalBayar = totalHarga - diskon;
@@ -39,6 +40,7 @@ public class Soal1 {
         System.out.printf("%-13s: Rp%d%n", "Total bayar", totalBayar);
         // Tutup Scanner agar sumber daya masukan dibebaskan kembali
         input.close();
+    // Penutup method main
     }
 
     // Method bantuan untuk meminta satu jumlah gelas dan menolak masukan yang tidak sah
@@ -55,13 +57,19 @@ public class Soal1 {
                 if (nilai >= 0) {
                     // Kembalikan nilai yang sudah sah ke pemanggil method
                     return nilai;
+                // Penutup blok pemeriksaan nilai yang tidak negatif
                 }
+            // Cabang lain dijalankan bila masukan bukan bilangan bulat
             } else {
                 // Buang token yang bukan angka agar tidak menyumbat masukan berikutnya
                 input.next();
+            // Penutup blok pembuangan token yang bukan angka
             }
             // Beri tahu pengguna bahwa masukan sebelumnya tidak sah
             System.out.println("Masukkan angka bulat 0 atau lebih.");
+        // Penutup perulangan permintaan masukan
         }
+    // Penutup method mintaJumlah
     }
+// Penutup class Soal1
 }

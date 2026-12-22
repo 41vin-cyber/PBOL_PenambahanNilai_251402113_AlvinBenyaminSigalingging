@@ -23,9 +23,11 @@ public class Soal3 {
             String label = "Motor " + (i + 1) + " (" + lamaParkir[i] + " jam)";
             // Tampilkan biaya parkir motor tersebut dengan format Rupiah
             System.out.printf("%-17s: Rp%d%n", label, biaya);
+        // Penutup perulangan for perhitungan tiap motor
         }
         // Tampilkan total pendapatan dari ketiga motor setelah perulangan selesai
         System.out.printf("%-17s: Rp%d%n", "Total pendapatan", totalPendapatan);
+    // Penutup method main
     }
 
     // Method hitungBiaya mengembalikan biaya parkir berdasarkan lama parkir dalam jam
@@ -34,6 +36,7 @@ public class Soal3 {
         if (jam <= 0) {
             // Kembalikan nol untuk lama parkir yang tidak sah
             return 0;
+        // Penutup blok pemeriksaan lama parkir yang tidak sah
         }
         // Jam pertama dikenai tarif penuh, sisanya dikenai tarif per jam berikutnya
         int biaya = TARIF_JAM_PERTAMA + (jam - 1) * TARIF_JAM_BERIKUTNYA;
@@ -41,8 +44,11 @@ public class Soal3 {
         if (biaya > BIAYA_MAKSIMAL) {
             // Kembalikan biaya maksimal saat hitungan melewati batas
             return BIAYA_MAKSIMAL;
+        // Penutup blok pembatasan biaya maksimal
         }
         // Kembalikan biaya hasil perhitungan untuk lama parkir yang wajar
         return biaya;
+    // Penutup method hitungBiaya
     }
+// Penutup class Soal3
 }

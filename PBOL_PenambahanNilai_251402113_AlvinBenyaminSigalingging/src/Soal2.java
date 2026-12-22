@@ -18,12 +18,15 @@ public class Soal2 {
             if (nilaiKuis[i] > tertinggi) {
                 // Simpan nilai kuis ke-i sebagai nilai tertinggi yang baru
                 tertinggi = nilaiKuis[i];
+            // Penutup blok pemeriksaan nilai tertinggi
             }
             // Perbarui nilai terendah bila nilai kuis ke-i lebih kecil dari yang tercatat
             if (nilaiKuis[i] < terendah) {
                 // Simpan nilai kuis ke-i sebagai nilai terendah yang baru
                 terendah = nilaiKuis[i];
+            // Penutup blok pemeriksaan nilai terendah
             }
+        // Penutup perulangan for penelusuran array
         }
         // Rata-rata dihitung dari total dibagi banyaknya nilai, dibagi sebagai pecahan agar tidak terpotong
         double rataRata = (double) total / nilaiKuis.length;
@@ -33,9 +36,11 @@ public class Soal2 {
         if (rataRata >= 70) {
             // Isi status dengan Lulus saat rata-rata memenuhi syarat
             status = "Lulus";
+        // Cabang lain dijalankan bila rata-rata belum mencapai 70
         } else {
             // Isi status dengan Remedial saat rata-rata belum memenuhi syarat
             status = "Remedial";
+        // Penutup blok percabangan penentuan status
         }
         // Tampilkan rata-rata dengan satu angka di belakang titik desimal
         System.out.printf("%-15s: %.1f%n", "Rata-rata", rataRata);
@@ -45,5 +50,7 @@ public class Soal2 {
         System.out.printf("%-15s: %d%n", "Nilai terendah", terendah);
         // Tampilkan status kelulusan Andi
         System.out.printf("%-15s: %s%n", "Status", status);
+    // Penutup method main
     }
+// Penutup class Soal2
 }
